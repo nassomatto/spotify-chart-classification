@@ -1,0 +1,5 @@
+*.csv
+
+.DS_Store
+PROJECT_HANDOFF_spotify_project.md
+.ipynb_checkpoints/
